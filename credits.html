@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="ro" data-type="place" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vatra Nordului: photograph credits</title>
+<meta name="description" content="The photographers, licences and source pages of the photographs on the Vatra Nordului website.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vatra Nordului: restaurant în Corjeuți, raionul Briceni">
+<meta property="og:description" content="Sushi, platouri, bucătărie moldovenească și cafea în Corjeuți.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#e6ebe3">
+<!-- <link rel="canonical" href="https://(domeniul restaurantului)/"> -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400..600&family=Figtree:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #e6ebe3; --p-surface: #d7ded3; --p-ink: #1c241f; --p-muted: #4b564e;
+  --p-accent: #7a2232; --p-accent-ink: #ffffff; --p-action: #7a2232; --p-action-ink: #ffffff;
+  --p-inv-bg: #1c241f; --p-inv-surface: #27302a; --p-inv-ink: #e6ebe3; --p-inv-muted: #9aa59c;
+  --p-inv-accent: #e6ebe3; --p-inv-accent-ink: #1c241f; --p-inv-action: #e6ebe3; --p-inv-action-ink: #1c241f;
+  --font-display: "Literata", Georgia, serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+}
+/* page CSS: only what sits inside a visual */
+.menu-card .panel { --p-h: 200px; }
+.film { margin: 0; position: relative; background: var(--p-ink); aspect-ratio: 16 / 9; }
+.film > video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.media-col { display: grid; gap: var(--s-5); align-content: start; }
+.media-col .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-5); }
+.media-col .pair img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.rows small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-body); line-height: 24px; }
+.platter { display: grid; gap: var(--s-4); align-content: start; color: inherit; text-decoration: none; }
+.platter .ph { overflow: hidden; aspect-ratio: 4 / 3; }
+.platter .ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.platter h3 { margin: 0; font: var(--display-weight) 20px/28px var(--font-display); }
+.platter p { margin: 0; }
+.platter .price { font-variant-numeric: tabular-nums; font-weight: 500; }
+.develop { margin: 0; overflow: hidden; height: min(560px, var(--ly-fit, 560px)); }
+.develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.book-photo { margin: 0; overflow: hidden; }
+.book-photo { align-self: stretch; }
+.book-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.close__word { font-size: clamp(56px, 9.6vw, 136px); line-height: 1.1; padding-top: .06em; white-space: nowrap; overflow: visible; }
+.film { overflow: visible; }
+.film > video:focus, .film > video:focus-visible { outline: 3px solid #1c241f; outline-offset: 3px; }
+#platouri .grid { align-items: stretch; }
+.platter .price { margin-top: auto; }
+.book-panel { background: var(--p-surface); padding: var(--s-7); }
+/* intro: video pe tot ecranul, 5 secunde fără derulare */
+.intro { display: none; }
+.intro-lock, .intro-lock body { overflow: hidden !important; height: 100%; touch-action: none; }
+.intro-lock .intro { display: grid; position: fixed; inset: 0; z-index: 100; background: #1d1813; color: #e6ebe3; place-items: center; transition: opacity .8s ease, visibility .8s; }
+.intro.is-out { opacity: 0; visibility: hidden; pointer-events: none; }
+.intro video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 72%; opacity: .7; }
+.intro__text { position: relative; z-index: 1; text-align: center; padding: 24px; }
+.intro__name { margin: 0; font: 400 clamp(44px, 9vw, 128px)/1 var(--font-display); letter-spacing: -0.03em; opacity: 0; transform: translateY(16px); animation: introIn 1s .4s cubic-bezier(.2,.7,.2,1) forwards; }
+.intro__line { margin: 16px 0 0; font: 400 clamp(17px, 1.6vw, 22px)/1.4 var(--font-text); opacity: 0; animation: introIn 1s 1.1s cubic-bezier(.2,.7,.2,1) forwards; }
+.intro__bar { position: absolute; left: 0; bottom: 0; height: 4px; width: 100%; background: var(--p-accent); transform-origin: left; transform: scaleX(0); animation: introBar 5s linear forwards; animation-play-state: paused; }
+.intro.is-run .intro__bar { animation-play-state: running; }
+@keyframes introIn { to { opacity: 1; transform: none; } }
+@keyframes introBar { to { transform: scaleX(1); } }
+/* mai puțin spațiu: secțiunile au înălțimea conținutului, nu un ecran întreg */
+main > section.hero { height: auto !important; min-height: 0 !important; padding-bottom: 72px !important; }
+main > section.section:not(.hero) { height: auto !important; min-height: 0 !important; padding-top: 88px; padding-bottom: 88px; }
+footer.closing { height: auto !important; min-height: 0 !important; padding-top: 88px; }
+.rows > li { padding-block: 10px; }
+.rows > li:first-child { padding-top: 0; }
+.rows small { font-size: 15px; line-height: 20px; }
+.section-head { margin-bottom: 32px; }
+/* video sus */
+.hero__pause { position: absolute; z-index: 2; top: calc(var(--nav) + 16px); right: 16px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(43,36,30,.72); color: #fff; display: grid; place-items: center; cursor: pointer; }
+.hero__pause:hover { background: rgba(43,36,30,.9); }
+.hero__pause:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+/* textul apare la derulare */
+.rv [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0ms); }
+.rv [data-reveal].is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .rv [data-reveal] { opacity: 1; transform: none; transition: none; } }
+/* planul sălii */
+.plan-wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px; align-items: start; margin-bottom: 32px; }
+.plan { background: #fffaf2; border: 1px solid color-mix(in oklab, var(--p-ink) 14%, transparent); padding: 16px; }
+.plan svg { display: block; width: 100%; height: auto; }
+.plan .wall { fill: none; stroke: var(--p-ink); stroke-width: 3; }
+.plan .win { stroke: #8fb3c9; stroke-width: 6; }
+.plan .zone-label { font: 500 13px var(--font-text); fill: var(--p-muted); }
+.plan .terrace { fill: #eef0e2; stroke: #9aa37a; stroke-dasharray: 6 5; }
+.plan .bar { fill: var(--p-surface); }
+.plan .tbl { cursor: pointer; outline: none; }
+.plan .tbl .top { fill: #e3d3bb; stroke: var(--p-ink); stroke-width: 1.5; transition: fill .2s; }
+.plan .tbl .chair { fill: #cdbca3; }
+.plan .tbl text { font: 600 12px var(--font-text); fill: var(--p-ink); pointer-events: none; }
+.plan .tbl:hover .top { fill: #f0c9b6; }
+.plan .tbl:focus-visible .top { stroke: var(--p-accent); stroke-width: 3; }
+.plan .tbl.is-sel .top { fill: var(--p-accent); }
+.plan .tbl.is-sel text { fill: #fff; }
+.plan-legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 12px; font-size: 14px; color: var(--p-muted); }
+.spot { display: grid; gap: 12px; align-content: start; }
+.spot__img { margin: 0; overflow: hidden; aspect-ratio: 4 / 3; background: var(--p-surface); }
+.spot__img img { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .35s; }
+.spot__img img.is-fading { opacity: 0; }
+.spot h3 { margin: 0; font: var(--display-weight) 24px/30px var(--font-display); }
+.spot p { margin: 0; }
+.spot .seats { color: var(--p-muted); }
+@media (max-width: 1023px) { .plan-wrap { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 1023px) {
+  .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); }
+  .book-photo { aspect-ratio: 4 / 3; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  #platouri .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #platouri .platter { grid-column: auto; }
+  #platouri .platter .ph { aspect-ratio: 4 / 5; }
+}
+@media (max-width: 639px) { #platouri .platter .ph { aspect-ratio: 16 / 9; } .close__word { font-size: 12.5vw; } .nav:not(.is-open) .nav__actions { display: none; } .nav:not(.is-open) .nav__toggle { margin-left: auto; }  .book-panel { padding: var(--s-5); } }
+</style>
+<script>(function(){var r=document.documentElement;if(!matchMedia('(prefers-reduced-motion: reduce)').matches){r.classList.add('intro-lock');if('scrollRestoration' in history)history.scrollRestoration='manual';}})()</script>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+</head>
+<body>
+<div class="intro" id="intro" aria-hidden="true">
+  <video id="intro-video" autoplay muted loop playsinline preload="auto"><source src="assets/video/sarmale.mp4" type="video/mp4"></video>
+  <div class="intro__text">
+    <p class="intro__name">Vatra Nordului</p>
+    <p class="intro__line">Sushi, platouri și bucate moldovenești în Corjeuți</p>
+  </div>
+  <div class="intro__bar"></div>
+</div>
+<!-- type: place (restaurant și cafenea), compact page
+     deal: palette flour-terracotta (un fond de făină și roșul de cărămidă al unui cuptor, pentru o casă cu mâncare la vatră),
+     type literata (Literata / Figtree), hero place, nav-cards, close-word (moment de tip: numele), footer-columns,
+     rhythm surface-pairs (meniul pe banda --g-alt), buttons block, mark leaf, oferta tall-small (adaptat: video + două fotografii),
+     the place trio: not used (pagina are 7 ecrane; secțiunea „locul” scoasă), rooms: not used
+     moments: picture-develops pe fotografia de la #cafenea
+     video: client slot, filmul cu prepararea sushi (stand-in, Wikimedia Commons), pornește la click -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Sari la conținut</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="leaf" aria-hidden="true"></span>Vatra Nordului</a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item">
+        <a class="nav__link" href="#meniu">Meniu <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="#meniu">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f10252912-500.jpg" alt="Rulouri maki cu somon, avocado și susan"></div>
+              <span class="t-card">Sushi</span>
+              <span class="t-small muted">Rulouri și nigiri, de la 85 lei</span>
+            </a>
+            <a class="menu-card span-4" href="#meniu">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f1267140-500.jpg" alt="Sarmale în foi de varză cu mămăligă"></div>
+              <span class="t-card">Bucătăria casei</span>
+              <span class="t-small muted">Zeamă, sarmale, tochitură, de la 45 lei</span>
+            </a>
+            <a class="menu-card span-4" href="#platouri">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f77827381-500.jpg" alt="Platou de sashimi pe o tavă de lemn"></div>
+              <span class="t-card">Platouri</span>
+              <span class="t-small muted">Pentru 4 până la 6 persoane, de la 310 lei</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#platouri">Platouri</a></div>
+      <div class="nav__item"><a class="nav__link" href="#cafenea">Cafenea</a></div>
+      <div class="nav__item"><a class="nav__link" href="#visit">Contact</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#rezervare">Rezervă o masă</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Meniu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <p><a class="link" href="index.html">Vatra Nordului</a></p>
+  <section class="credits-list" id="credits" aria-labelledby="credits-h">
+    <h1 id="credits-h">Photograph credits</h1>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Homemade_sushi_rolls,_2009.jpg">Stacy</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Cheese_platter,_french_style_(42231088730).jpg">Ella Olsson from Stockholm, Sweden</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Cappuccino_coffee_in_ceramic_cup_04.jpg">Shruti.shah</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Nigiri_Sushi_(26505096851).jpg">Tim Reckmann from Hamm, Deutschland</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Sashimi_combo_(30122297838).jpg">pelican from Tokyo, Japan</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Sarmalute_mamaliguta.JPG">User:Themightyquill</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Sausages_on_a_Grill.jpg">Adrian Scottow from London, England</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Vegan_sushi_plate.jpg">Christo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Mountains_Priceless_Seats_beside_Window_20121104.JPG">玄史生</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Modern_cafe_interior_design_with_empty_tables_and_stylish_decor_located_in_an_urban_area.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Universit%C3%A4t_Wien_Campus_Hof_(Ian_Ehm)_6.jpg">Ian Ehm ( https://www.ianehm.com/ )</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Romanian_sarmale_with_polenta.jpg">Lauren Stephan</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Table_set_for_dining_in_a_modern_restaurant_with_a_vase_of_flowers_and_elegant_decorafternoon.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Dining_setup_at_a_restaurant_with_glasses_and_utensils_on_tables.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Restaurant_interior_with_empty_tables_prepared_for_guests.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Restaurant_N%C3%A4sinneula.jpg">kallerna</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Table_set_for_dining_in_a_modern_restaurant_interior_with_wooden_walls_and_elegant_decor.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Bahay_ni_Cabel_Heritage_Restaurant_2026-06-15Interior_floors_02.jpg">P1898</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Cozy_cafe_interior_with_stylish_seating_and_large_windows_on_a_quiet_street.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Two_chairs_and_a_table_with_drinks_and_snacks_in_a_bright_room_with_large_windows.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Modern_dining_area_with_wooden_decor_and_empty_tables_inviting_guests_to_enjoy_a_meal_at_a_restaurant.jpg">Shixart1985</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Buildings_@_Nouvelle_Mafate_11.jpg">Rémih</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Bers%C3%A5-berceau_2.jpg">Svenboatbuilder</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+      <li>Film (intro, sarmale): <a href="https://www.pexels.com/video/baking-stuffed-cabbage-rolls-in-a-home-oven-36980258/">Николай Викторович Ульяненко</a>, <a href="https://www.pexels.com/license/">Pexels License</a></li>
+      <li>Film (sus, sushi pe bandă): <a href="https://commons.wikimedia.org/wiki/File:Rotary_sushi_-_germany_-_2015_jan_2.webm">Nesnad</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      <li>Film (meniu): <a href="https://commons.wikimedia.org/wiki/File:Making_Sushi.webmhd.webm">Trelhe</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer closing footer--visit" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">O masă pentru familie sau prieteni</h2><p class="t-lead">Sushi, sarmale și platouri, în Corjeuți.</p></div>
+        <a class="btn btn--primary" href="#rezervare">Rezervă o masă<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">Vatra Nordului</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <address class="footer__address">Corjeuți, raionul Briceni</address>
+          <p><a class="link" href="https://www.openstreetmap.org/search?query=Corjeu%C8%9Bi%20Briceni">Vezi zona pe hartă</a></p>
+        </div>
+        <div class="span-6 start-7 stack-4">
+          <h3>Program</h3>
+          <dl class="hours" data-tz="Europe/Chisinau" data-assumed><dt data-days="mon-thu">Luni–joi</dt><dd>8:00–22:00</dd><dt data-days="fri,sat">Vineri, sâmbătă</dt><dd>8:00–23:00</dd><dt data-days="sun">Duminică</dt><dd>9:00–22:00</dd></dl>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Vatra Nordului</span>
+        <a class="credits" href="credits.html">Fotografii și film via Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Acțiuni rapide">
+  <a class="btn btn--primary" href="#rezervare">Rezervă o masă</a>
+</nav>
+<script>
+{
+  const root = document.documentElement;
+  /* intro: după 5 secunde se deblochează derularea */
+  const intro = document.getElementById('intro');
+  if (root.classList.contains('intro-lock')) {
+    window.scrollTo(0, 0);
+    const iv = document.getElementById('intro-video');
+    let started = false;
+    const start = () => {
+      if (started) return; started = true;
+      intro.classList.add('is-run');
+      setTimeout(() => {
+        intro.classList.add('is-out');
+        setTimeout(() => { root.classList.remove('intro-lock'); intro.remove(); }, 800);
+      }, 5000);
+    };
+    iv.addEventListener('playing', start);
+    iv.play().catch(() => {});
+    setTimeout(start, 3000); /* dacă video-ul nu poate porni, intro-ul nu rămâne blocat */
+  } else { intro.remove(); }
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* textul apare la derulare */
+  if ('IntersectionObserver' in window && !reduce) {
+    root.classList.add('rv');
+    const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }, { rootMargin: '0px 0px -12% 0px' });
+    document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
+  }
+  /* video sus: pauză */
+  const v = document.getElementById('hero-video'), pb = document.getElementById('hero-pause');
+  const icon = (p) => p ? '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h3v10H4zM9 3h3v10H9z" fill="currentColor"/></svg>' : '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3l8 5-8 5z" fill="currentColor"/></svg>';
+  const sync = () => { const p = !v.paused; pb.innerHTML = icon(p); pb.setAttribute('aria-label', p ? 'Oprește video-ul' : 'Pornește video-ul'); };
+  if (reduce) v.pause();
+  v.addEventListener('play', sync); v.addEventListener('pause', sync); sync();
+  pb.addEventListener('click', () => { v.paused ? v.play() : v.pause(); });
+  /* planul sălii */
+  const Z = {
+    fereastra: { name: 'Lângă geam', seats: 'Masă de 2 persoane' },
+    canapea: { name: 'Pe canapea', seats: 'Masă de 2–3 persoane' },
+    sala: { name: 'Sala mare', seats: 'Masă de 4 persoane, se poate uni cu cea de alături' },
+    grup: { name: 'Sala pentru grupuri', seats: 'O masă de 10–12 persoane' },
+    terasa: { name: 'Terasa', seats: 'Masă de 4 persoane, din mai până în septembrie' }
+  };
+  /* fiecare masă cu poza ei */
+  const M = {
+    F1: { img: 'assets/img/photo-f22660512-960.jpg', alt: 'Mese joase lângă un perete de geamuri, cu grădina în spate', desc: 'Prima masă de la geam, cu vedere spre grădină. Lumină de zi până seara.' },
+    F2: { img: 'assets/img/photo-f94298133-960.jpg', alt: 'Masă cu față de masă albă lângă un geam înalt, la apus', desc: 'Masă cu față de masă albă, chiar la geam. Seara prinde apusul.' },
+    F3: { img: 'assets/img/photo-f194983346-960.jpg', alt: 'Mese rotunde de lemn cu fotolii, lângă un geam mare', desc: 'Masă rotundă cu două fotolii, între geam și sală.' },
+    F4: { img: 'assets/img/photo-f188972237-960.jpg', alt: 'Două fotolii de piele și o măsuță lângă o perdea albă', desc: 'Colțul cu fotolii de piele, bun pentru o cafea sau un desert.' },
+    C1: { img: 'assets/img/photo-f189498730-960.jpg', alt: 'Masă pusă lângă o canapea tapițată, cu o vază cu flori', desc: 'Masă lângă canapeaua moale de la perete. Liniștită, departe de intrare.' },
+    C2: { img: 'assets/img/photo-f194081021-960.jpg', alt: 'Masă cu față de masă albă și două fotolii de răchită, într-o cameră verde', desc: 'Masa din colțul separat, cu fotolii de răchită. Pentru o cină în doi.' },
+    S1: { img: 'assets/img/photo-f188972177-960.jpg', alt: 'Mese de lemn puse cu pahare de vin și șervete', desc: 'Masă în mijlocul sălii, aproape de bar.' },
+    S2: { img: 'assets/img/photo-f187294783-960.jpg', alt: 'Masă de lemn pusă cu tacâmuri și șervete, cu sala în spate', desc: 'Masă de lemn lângă coloană, cu vedere spre toată sala.' },
+    S3: { img: 'assets/img/photo-f188972205-500.jpg', alt: 'Mese de lemn cu scaune tapițate, lângă un paravan de metal', desc: 'Masă lângă paravan, puțin ferită de restul sălii.' },
+    S4: { img: 'assets/img/photo-f188972206-960.jpg', alt: 'Rând de mese puse lângă un perete de lemn', desc: 'Masă lângă peretele de lemn, aproape de bucătărie.' },
+    G1: { img: 'assets/img/photo-f189498724-960.jpg', alt: 'Masă lungă de lemn cu opt scaune și flori uscate', desc: 'Sală separată cu masa lungă, pentru aniversări, cumătrii și mese de familie.' },
+    T1: { img: 'assets/img/photo-f180545312-500.jpg', alt: 'Terasă cu mese de lemn sub copaci mari', desc: 'Masă pe terasă, la umbra copacilor.' },
+    T2: { img: 'assets/img/photo-f4317060-960.jpg', alt: 'Masă rotundă cu patru scaune de lemn în grădină, între tufe', desc: 'Masa din grădină, între tufe, ferită de drum.' },
+    T3: { img: 'assets/img/photo-f202795140-960.jpg', alt: 'Masă pe terasă cu sarmale, mămăligă și pahare de vin', desc: 'Masă pe terasă, lângă balustradă, cu verdeață în jur.' },
+    T4: { img: 'assets/img/photo-f188558231-960.jpg', alt: 'Mese de lemn pe iarbă în fața unei case de lemn', desc: 'Masă de lemn pe iarbă, la capătul terasei. Bună pentru familii cu copii.' }
+  };
+  const img = document.getElementById('spot-img'), nm = document.getElementById('spot-name'), st = document.getElementById('spot-seats'), ds = document.getElementById('spot-desc'), pk = document.getElementById('spot-pick'), field = document.getElementById('f-table');
+  let current = 'F1';
+  const choose = (g) => {
+    document.querySelectorAll('.tbl.is-sel').forEach((t) => { t.classList.remove('is-sel'); t.setAttribute('aria-pressed', 'false'); });
+    g.classList.add('is-sel'); g.setAttribute('aria-pressed', 'true');
+    const z = Z[g.dataset.zone]; current = g.dataset.table; const m = M[current];
+    nm.textContent = z.name + ', masa ' + current; st.textContent = z.seats; ds.textContent = m.desc; pk.textContent = 'Aleg masa ' + current;
+    if (img.getAttribute('src') !== m.img) { img.classList.add('is-fading'); setTimeout(() => { img.src = m.img; img.alt = m.alt; img.onload = () => img.classList.remove('is-fading'); }, reduce ? 0 : 250); }
+  };
+  document.querySelectorAll('.plan .tbl').forEach((g) => {
+    g.setAttribute('aria-pressed', 'false');
+    g.addEventListener('click', () => choose(g));
+    g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(g); } });
+  });
+  pk.addEventListener('click', () => { field.value = 'Masa ' + current + ' (' + Z[document.querySelector('.tbl.is-sel')?.dataset.zone || 'fereastra'].name + ')'; });
+  choose(document.querySelector('.tbl[data-table="F1"]'));
+  /* pozele meselor se încarcă din timp, ca schimbarea să fie imediată */
+  addEventListener('load', () => setTimeout(() => Object.values(M).forEach((x) => { new Image().src = x.img; }), 1500));
+}
+</script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
